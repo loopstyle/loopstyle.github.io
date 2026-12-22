@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F0DF"/>
+      <stop offset="100%" stop-color="#E7DEC1"/>
+    </linearGradient>
+    <linearGradient id="bodyWool" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#32373E"/>
+      <stop offset="55%" stop-color="#22252A"/>
+      <stop offset="100%" stop-color="#17191D"/>
+    </linearGradient>
+    <linearGradient id="leatherSleeve" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E8DFC5"/>
+      <stop offset="45%" stop-color="#F5EED8"/>
+      <stop offset="100%" stop-color="#D2C4A0"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2B2D2F" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#2B2D2F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <ellipse cx="200" cy="340" rx="128" ry="16" fill="url(#shadow)"/>
+  <!-- Raglan Leather Sleeves (Rounded Puffy Bomber Volume) -->
+  <path d="M132 82 C96 92 70 128 60 194 L56 266 L98 274 L112 204 L126 146 Z" fill="url(#leatherSleeve)" stroke="#8F8260" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M268 82 C304 92 330 128 340 194 L344 266 L302 274 L288 204 L274 146 Z" fill="url(#leatherSleeve)" stroke="#8F8260" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Sleeve Leather Highlights -->
+  <path d="M98 116 C82 146 74 184 72 224" stroke="#FFFFFF" stroke-width="5" opacity="0.45" fill="none" stroke-linecap="round"/>
+  <path d="M302 116 C318 146 326 184 328 224" stroke="#FFFFFF" stroke-width="5" opacity="0.45" fill="none" stroke-linecap="round"/>
+  <!-- Striped Ribbed Cuffs -->
+  <path d="M56 264 L98 272 L95 292 L54 284 Z" fill="#22252A" stroke="#17191D" stroke-width="1.5"/>
+  <path d="M55 271 L96 279 M54.5 279 L95.5 287" stroke="#F9F0D3" stroke-width="2.2"/>
+  <path d="M344 264 L302 272 L305 292 L346 284 Z" fill="#22252A" stroke="#17191D" stroke-width="1.5"/>
+  <path d="M345 271 L304 279 M345.5 279 L304.5 287" stroke="#F9F0D3" stroke-width="2.2"/>
+  <!-- Main Bomber Body (Boxier Blouson Fit) -->
+  <path d="M132 82 C152 72 174 68 200 68 C226 68 248 72 268 82 L278 272 C278 286 270 296 258 296 L142 296 C130 296 122 286 122 272 Z" fill="url(#bodyWool)" stroke="#141619" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Ribbed Baseball Collar -->
+  <path d="M158 72 Q200 94 242 72 L248 88 Q200 116 152 88 Z" fill="#22252A" stroke="#141619" stroke-width="1.6"/>
+  <path d="M156 80 Q200 104 244 80" fill="none" stroke="#F9F0D3" stroke-width="2.4"/>
+  <path d="M155 86 Q200 110 245 86" fill="none" stroke="#C9A24A" stroke-width="1.6"/>
+  <!-- Ribbed Striped Waistband -->
+  <rect x="128" y="276" width="144" height="24" rx="7" fill="#22252A" stroke="#141619" stroke-width="1.8"/>
+  <line x1="130" y1="284" x2="270" y2="284" stroke="#F9F0D3" stroke-width="2.4"/>
+  <line x1="130" y1="292" x2="270" y2="292" stroke="#C9A24A" stroke-width="1.8"/>
+  <!-- Center Snap-Button Placket -->
+  <line x1="200" y1="104" x2="200" y2="276" stroke="#3E444D" stroke-width="2"/>
+  <g fill="#F9F0D3" stroke="#8F8260" stroke-width="1">
+    <circle cx="200" cy="122" r="4"/><circle cx="200" cy="156" r="4"/><circle cx="200" cy="190" r="4"/><circle cx="200" cy="224" r="4"/><circle cx="200" cy="258" r="4"/>
+  </g>
+  <!-- Slanted Cream Leather-Trimmed Pockets -->
+  <line x1="142" y1="234" x2="162" y2="208" stroke="#F5EED8" stroke-width="6" stroke-linecap="round"/>
+  <line x1="142" y1="234" x2="162" y2="208" stroke="#17191D" stroke-width="1.6" stroke-linecap="round"/>
+  <line x1="258" y1="234" x2="238" y2="208" stroke="#F5EED8" stroke-width="6" stroke-linecap="round"/>
+  <line x1="258" y1="234" x2="238" y2="208" stroke="#17191D" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Varsity Chenille Patch (Collegiate F) -->
+  <g transform="translate(232, 146)">
+    <path d="M-10 -14 L11 -14 L11 -7 L-3 -7 L-3 -2 L8 -2 L8 5 L-3 5 L-3 14 L-10 14 Z" fill="#C9A24A" stroke="#F9F0D3" stroke-width="2" stroke-linejoin="round"/>
+    <text x="0" y="27" text-anchor="middle" fill="#F9F0D3" font-family="sans-serif" font-weight="900" font-size="8" letter-spacing="1">FTU K60</text>
+  </g>
+</svg>

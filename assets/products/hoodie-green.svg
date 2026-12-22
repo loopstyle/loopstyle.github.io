@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F0DF"/>
+      <stop offset="100%" stop-color="#E7DEC1"/>
+    </linearGradient>
+    <linearGradient id="hoodBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#375740"/>
+      <stop offset="55%" stop-color="#283F2E"/>
+      <stop offset="100%" stop-color="#1D2F22"/>
+    </linearGradient>
+    <linearGradient id="hoodSleeve" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#32503A"/>
+      <stop offset="100%" stop-color="#1E3123"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#283F2E" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#283F2E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <ellipse cx="200" cy="346" rx="125" ry="18" fill="url(#shadow)"/>
+  <!-- Back Hood -->
+  <path d="M148 88 C150 48 176 34 200 34 C224 34 250 48 252 88 L236 106 L164 106 Z" fill="#1C2D20"/>
+  <path d="M161 92 C164 58 182 47 200 47 C218 47 236 58 239 92 Z" fill="#2A4230" opacity="0.7"/>
+  <!-- Left Sleeve -->
+  <path d="M132 104 C104 114 82 146 66 206 L58 268 L98 278 L114 214 L128 164 Z" fill="url(#hoodSleeve)" stroke="#16241A" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Right Sleeve -->
+  <path d="M268 104 C296 114 318 146 334 206 L342 268 L302 278 L286 214 L272 164 Z" fill="url(#hoodSleeve)" stroke="#16241A" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Ribbed Cuffs -->
+  <path d="M58 266 L98 276 L94 294 L55 284 Z" fill="#1A2B1E" stroke="#16241A" stroke-width="1.5"/>
+  <path d="M342 266 L302 276 L306 294 L345 284 Z" fill="#1A2B1E" stroke="#16241A" stroke-width="1.5"/>
+  <g stroke="#4B6E54" stroke-width="1.3" opacity="0.6">
+    <line x1="67" y1="269" x2="64" y2="286"/><line x1="77" y1="271" x2="74" y2="289"/><line x1="87" y1="274" x2="84" y2="291"/>
+    <line x1="333" y1="269" x2="336" y2="286"/><line x1="323" y1="271" x2="326" y2="289"/><line x1="313" y1="274" x2="316" y2="291"/>
+  </g>
+  <!-- Main Torso -->
+  <path d="M132 104 C146 92 162 88 200 88 C238 88 254 92 268 104 L280 296 C280 304 274 312 266 312 L134 312 C126 312 120 304 120 296 Z" fill="url(#hoodBody)" stroke="#16241A" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Ribbed Bottom Hem -->
+  <rect x="122" y="294" width="156" height="24" rx="6" fill="#1B2B1F" stroke="#16241A" stroke-width="1.5"/>
+  <g stroke="#4B6E54" stroke-width="1.3" opacity="0.55">
+    <line x1="138" y1="295" x2="138" y2="317"/><line x1="154" y1="295" x2="154" y2="317"/><line x1="170" y1="295" x2="170" y2="317"/><line x1="186" y1="295" x2="186" y2="317"/><line x1="202" y1="295" x2="202" y2="317"/><line x1="218" y1="295" x2="218" y2="317"/><line x1="234" y1="295" x2="234" y2="317"/><line x1="250" y1="295" x2="250" y2="317"/><line x1="266" y1="295" x2="266" y2="317"/>
+  </g>
+  <!-- Front Hood Cowl -->
+  <path d="M158 92 C164 114 180 128 200 128 C220 128 236 114 242 92 C230 98 214 102 200 102 C186 102 170 98 158 92 Z" fill="#1E3023" stroke="#16241A" stroke-width="1.5"/>
+  <path d="M154 90 C158 118 176 134 200 134 C224 134 242 118 246 90" fill="none" stroke="#456B4E" stroke-width="2.5" opacity="0.7"/>
+  <!-- Drawstrings -->
+  <circle cx="187" cy="126" r="3" fill="#C9A24A"/>
+  <circle cx="213" cy="126" r="3" fill="#C9A24A"/>
+  <path d="M187 128 C184 148 183 166 185 184" fill="none" stroke="#F9F0D3" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M213 128 C216 146 218 164 216 180" fill="none" stroke="#F9F0D3" stroke-width="3.2" stroke-linecap="round"/>
+  <rect x="182.5" y="180" width="5" height="8" rx="2" fill="#C9A24A"/>
+  <rect x="213.5" y="176" width="5" height="8" rx="2" fill="#C9A24A"/>
+  <!-- Kangaroo Pocket -->
+  <path d="M152 222 L248 222 L259 278 L141 278 Z" fill="#233829" stroke="#4B6E54" stroke-width="1.6" stroke-dasharray="4 2.5"/>
+  <path d="M152 222 L141 278 M248 222 L259 278" stroke="#16241A" stroke-width="2.5" opacity="0.6"/>
+  <!-- Subtle FTU Crest -->
+  <g transform="translate(226, 152)">
+    <circle cx="0" cy="0" r="16" fill="#1E3023" stroke="#C9A24A" stroke-width="1.5" opacity="0.9"/>
+    <text x="0" y="3" text-anchor="middle" fill="#F9F0D3" font-family="sans-serif" font-weight="900" font-size="9" letter-spacing="0.5">FTU</text>
+  </g>
+  <!-- Fabric Highlights -->
+  <path d="M140 120 Q138 180 133 230" stroke="#5F7A57" stroke-width="3" opacity="0.28" fill="none" stroke-linecap="round"/>
+  <path d="M260 120 Q262 180 267 230" stroke="#5F7A57" stroke-width="3" opacity="0.22" fill="none" stroke-linecap="round"/>
+</svg>
